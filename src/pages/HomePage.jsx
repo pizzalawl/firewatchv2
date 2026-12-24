@@ -1,6 +1,7 @@
 import Map from '../components/Map.jsx'
 import Navbar from '../components/Navbar.jsx'
 import Footer from '../components/Footer.jsx'
+import { Link } from 'react-router-dom';
 
 export default function HomePage() {
   return (
@@ -17,7 +18,7 @@ export default function HomePage() {
                 facilitar su prevencion. Ayudanos a rellenar nuestra base de datos, que cada dia se vuelve mas expansiva.
               </p>
               <div class="card-actions justify-start">
-                <a href="/report"><button class="btn btn-warning">Reportar Un Incendio</button></a>
+                <Link to="/report" className="btn btn-warning">Reportar Un Incendio</Link>
               </div>
             </div>
           </div>
