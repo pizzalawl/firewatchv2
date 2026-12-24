@@ -17,7 +17,7 @@ export default function HomePage() {
                 facilitar su prevencion. Ayudanos a rellenar nuestra base de datos, que cada dia se vuelve mas expansiva.
               </p>
               <div class="card-actions justify-start">
-                <button class="btn btn-warning">Reportar Un Incendio</button>
+                <a href="/report"></><button class="btn btn-warning">Reportar Un Incendio</button></a>
               </div>
             </div>
           </div>
